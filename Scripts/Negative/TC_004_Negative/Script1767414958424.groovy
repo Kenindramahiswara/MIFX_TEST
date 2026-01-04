@@ -39,7 +39,8 @@ WebUI.setText(findTestObject('Object Repository/Page_Swag Labs/input_Checkout Yo
 
 WebUI.click(findTestObject('Object Repository/Page_Swag Labs/input_Cancel_continue'))
 
-WebUI.verifyMatch('Error: First Name is required', 'Error: First Name is required', false)
+WebUI.verifyElementText(findTestObject('Page_Swag Labs/Your_information_error_message'), 'Error: First Name is required', 
+    FailureHandling.STOP_ON_FAILURE)
 
 WebUI.takeFullPageScreenshot()
 

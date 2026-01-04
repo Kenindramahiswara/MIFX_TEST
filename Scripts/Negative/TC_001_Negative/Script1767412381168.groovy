@@ -27,7 +27,8 @@ WebUI.setEncryptedText(findTestObject('Object Repository/Page_Swag Labs/input_Sw
 
 WebUI.click(findTestObject('Object Repository/Page_Swag Labs/input_Swag Labs_login-button'))
 
-WebUI.verifyMatch('Username and password do not match any user in this service', 'Username and password do not match any user in this service', false)
+WebUI.verifyElementText(findTestObject('Page_Swag Labs/Login_error_message'), 'Epic sadface: Username and password do not match any user in this service', 
+    FailureHandling.STOP_ON_FAILURE)
 
 WebUI.takeFullPageScreenshot()
 
